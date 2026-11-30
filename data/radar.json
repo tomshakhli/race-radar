@@ -1,70 +1,6 @@
 {
-  "lastChecked": "2026-11-27T05:22:33Z",
+  "lastChecked": "2026-11-30T05:23:54Z",
   "races": [
-    {
-      "id": "fnul-nov-2026",
-      "name": "Friday Night Under the Lights 5K – November",
-      "date": "2026-11-27",
-      "venue": "Battersea Park, London SW11",
-      "distances": [
-        "5k"
-      ],
-      "status": "act",
-      "statusText": "Open to sub-16:15 men / sub-19:15 women via OpenTrack · elite races (sub-14:00 / sub-16:10) by email",
-      "url": "https://data.opentrack.run/en-gb/x/2026/GBR/fnulnov26/",
-      "why": "Flat two-lap evening 5K in Battersea Park with seeded waves – only the elite races still have places.",
-      "firstSeen": "2026-10-13",
-      "updated": "2026-11-20",
-      "contactEmail": "ben@bennoadcoaching.com",
-      "contactLabel": "Elite races (sub-14:00 men / sub-16:10 women)"
-    },
-    {
-      "id": "serpentine-lfotm-5k-nov-2026",
-      "name": "Serpentine Last Friday of the Month 5K – November",
-      "date": "2026-11-27",
-      "venue": "The Boathouse, Hyde Park, London W2",
-      "distances": [
-        "5k"
-      ],
-      "status": "act",
-      "statusText": "Online entry only · usually sells out a week before",
-      "url": "https://serpentinertc.eventrac.co.uk/e/last-friday-of-the-month-5k-14056",
-      "why": "Lunchtime two-lap 5K on a flat Hyde Park course run by Serpentine RTC – an easy central London PB chance.",
-      "firstSeen": "2026-11-02",
-      "updated": "2026-11-16"
-    },
-    {
-      "id": "abbey-dash-2026",
-      "name": "Leeds Abbey Dash",
-      "date": "2026-11-29",
-      "venue": "Leeds",
-      "distances": [
-        "10k"
-      ],
-      "status": "closed",
-      "statusText": "Sold out · elite applications closed",
-      "url": "https://www.runforall.com/events/10k/abbey-dash/",
-      "why": "England Athletics 10K Championships – a classic fast course with deep fields.",
-      "firstSeen": "2026-10-05",
-      "updated": "2026-11-23"
-    },
-    {
-      "id": "bmaf-5k-road-2026",
-      "name": "British Masters 5K Road Championships",
-      "date": "2026-11-29",
-      "venue": "Battersea Park, London SW11",
-      "distances": [
-        "5k"
-      ],
-      "status": "closed",
-      "statusText": "Entries full · waiting list by email",
-      "url": "https://bmaf.org.uk/fixtures/",
-      "why": "BMAF championship 5K on the flat Battersea Park loop – masters age groups only.",
-      "firstSeen": "2026-10-13",
-      "updated": "2026-10-13",
-      "contactEmail": "ben@bennoadcoaching.com",
-      "contactLabel": "Waiting list"
-    },
     {
       "id": "telford-10k-2026",
       "name": "Telford 10K",
@@ -81,6 +17,21 @@
       "updated": "2026-11-18",
       "contactEmail": "telford10k@yahoo.co.uk",
       "contactLabel": "Elite entries (sub-30:30 men / sub-35:00 women)"
+    },
+    {
+      "id": "serpentine-lfotm-5k-dec-2026",
+      "name": "Serpentine Last Friday of the Month 5K – December",
+      "date": "2026-12-18",
+      "venue": "The Boathouse, Hyde Park, London W2",
+      "distances": [
+        "5k"
+      ],
+      "status": "open",
+      "statusText": "Online entry only · usually sells out a week before",
+      "url": "https://serpentinertc.eventrac.co.uk/e/last-friday-of-the-month-5k-14056",
+      "why": "Lunchtime two-lap 5K on a flat Hyde Park course run by Serpentine RTC – an easy central London PB chance.",
+      "firstSeen": "2026-11-30",
+      "updated": "2026-11-30"
     },
     {
       "id": "ribble-valley-10k-2026",

@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-02T05:27:40Z",
+  "lastChecked": "2026-12-03T05:31:17Z",
   "races": [
     {
       "id": "telford-10k-2026",
@@ -280,6 +280,21 @@
       "why": "Flat, UKA-measured riverside half in Kingston with pacers, a short trip from south London.",
       "firstSeen": "2026-11-26",
       "updated": "2026-11-26"
+    },
+    {
+      "id": "brighton-10k-2027",
+      "name": "Brighton 10K 2027",
+      "date": "2027-11-14",
+      "venue": "Hove Lawns, Brighton",
+      "distances": [
+        "10k"
+      ],
+      "status": "announced",
+      "statusText": "Dated · register interest, entries not open",
+      "url": "https://runbaseevents.eventrac.co.uk/e/brighton-10k-10764",
+      "why": "Flat seafront 10K on Hove Lawns, a standout course for PBs, with the 2027 date now published.",
+      "firstSeen": "2026-12-03",
+      "updated": "2026-12-03"
     },
     {
       "id": "fnul-nye-2027",

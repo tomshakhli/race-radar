@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-03T05:31:17Z",
+  "lastChecked": "2026-12-04T05:27:47Z",
   "races": [
     {
       "id": "telford-10k-2026",
@@ -82,6 +82,21 @@
       "updated": "2026-11-02"
     },
     {
+      "id": "newcastle-10k-2027",
+      "name": "Top Flight Newcastle 10K 2027",
+      "date": "2027-01-23",
+      "venue": "Quayside, Newcastle upon Tyne",
+      "distances": [
+        "10k"
+      ],
+      "status": "announced",
+      "statusText": "Dated · entry status not confirmed",
+      "url": "https://www.topflightraces.com/",
+      "why": "Top Flight 10K on the Quayside, part of a fast 10K series with competitive front waves.",
+      "firstSeen": "2026-12-04",
+      "updated": "2026-12-04"
+    },
+    {
       "id": "armagh-5k-2027",
       "name": "Armagh International 5K",
       "date": "2027-02-11",
@@ -95,6 +110,21 @@
       "why": "Elite-heavy flat 5K circuit billed as one of the world's fastest road races, with a 3K alongside. Entry is restricted, so check how to apply before planning.",
       "firstSeen": "2026-10-13",
       "updated": "2026-11-09"
+    },
+    {
+      "id": "battersea-park-10k-2027",
+      "name": "Top Flight Battersea Park 10K 2027",
+      "date": "2027-02-13",
+      "venue": "Millennium Arena, Battersea Park, London SW11",
+      "distances": [
+        "10k"
+      ],
+      "status": "announced",
+      "statusText": "Dated · entry status not confirmed",
+      "url": "https://www.topflightraces.com/",
+      "why": "Top Flight 10K at Battersea Park's Millennium Arena, a short trip from south London.",
+      "firstSeen": "2026-12-04",
+      "updated": "2026-12-04"
     },
     {
       "id": "bmc-lee-valley-indoor-2027",
@@ -159,6 +189,21 @@
       "updated": "2026-10-13"
     },
     {
+      "id": "middlesbrough-half-2027",
+      "name": "Top Flight Middlesbrough Half Marathon 2027",
+      "date": "2027-03-07",
+      "venue": "Centre Square, Middlesbrough",
+      "distances": [
+        "half"
+      ],
+      "status": "announced",
+      "statusText": "Dated · entry status not confirmed",
+      "url": "https://www.topflightraces.com/",
+      "why": "Top Flight half marathon in Middlesbrough town centre.",
+      "firstSeen": "2026-12-04",
+      "updated": "2026-12-04"
+    },
+    {
       "id": "trafford-10k-2027",
       "name": "Trafford 10K",
       "date": "2027-03-07",
@@ -189,6 +234,21 @@
       "why": "Seeded evening 5K on a flat two-lap Battersea Park course with waves of up to 85.",
       "firstSeen": "2026-10-13",
       "updated": "2026-10-13"
+    },
+    {
+      "id": "chester-10k-2027",
+      "name": "Top Flight MBNA Chester 10K 2027",
+      "date": "2027-03-14",
+      "venue": "Event Village, Nuns Road, Chester",
+      "distances": [
+        "10k"
+      ],
+      "status": "announced",
+      "statusText": "Dated · entry status not confirmed",
+      "url": "https://www.topflightraces.com/",
+      "why": "Top Flight 10K at Chester's Event Village, part of the same fast 10K series.",
+      "firstSeen": "2026-12-04",
+      "updated": "2026-12-04"
     },
     {
       "id": "paddock-wood-half-2027",
@@ -237,6 +297,21 @@
       "updated": "2026-10-13"
     },
     {
+      "id": "chester-half-2027",
+      "name": "Top Flight Chester Half Marathon 2027",
+      "date": "2027-05-16",
+      "venue": "Event Village, The Roodee, Chester",
+      "distances": [
+        "half"
+      ],
+      "status": "announced",
+      "statusText": "Dated · entry status not confirmed",
+      "url": "https://www.topflightraces.com/",
+      "why": "Top Flight half marathon at Chester's Roodee racecourse.",
+      "firstSeen": "2026-12-04",
+      "updated": "2026-12-04"
+    },
+    {
       "id": "ranelagh-10k-2027",
       "name": "Ranelagh 10K",
       "date": "2027-05-30",
@@ -250,6 +325,21 @@
       "why": "Flat two-lap, chip-timed 10K along the Thames towpath through Ham, run by Richmond club Ranelagh Harriers.",
       "firstSeen": "2026-10-30",
       "updated": "2026-10-30"
+    },
+    {
+      "id": "altrincham-10k-2027",
+      "name": "Top Flight Altrincham 10K 2027",
+      "date": "2027-09-05",
+      "venue": "Cross Street, Altrincham",
+      "distances": [
+        "10k"
+      ],
+      "status": "announced",
+      "statusText": "Dated · entry status not confirmed",
+      "url": "https://www.topflightraces.com/",
+      "why": "Top Flight 10K on Altrincham's Cross Street, part of the same fast 10K series.",
+      "firstSeen": "2026-12-04",
+      "updated": "2026-12-04"
     },
     {
       "id": "westminster-mile-2027",
@@ -280,6 +370,36 @@
       "why": "Flat, UKA-measured riverside half in Kingston with pacers, a short trip from south London.",
       "firstSeen": "2026-11-26",
       "updated": "2026-11-26"
+    },
+    {
+      "id": "jarrow-10k-2027",
+      "name": "Top Flight Jarrow 10K 2027",
+      "date": "2027-10-17",
+      "venue": "Monkton Stadium, Jarrow",
+      "distances": [
+        "10k"
+      ],
+      "status": "announced",
+      "statusText": "Dated · entry status not confirmed",
+      "url": "https://www.topflightraces.com/",
+      "why": "Top Flight 10K at Monkton Stadium in Jarrow, part of the same fast 10K series.",
+      "firstSeen": "2026-12-04",
+      "updated": "2026-12-04"
+    },
+    {
+      "id": "fulham-10k-2027",
+      "name": "Top Flight Fulham 10K 2027",
+      "date": "2027-11-07",
+      "venue": "Eel Brook Common, London SW6",
+      "distances": [
+        "10k"
+      ],
+      "status": "announced",
+      "statusText": "Dated · entry status not confirmed",
+      "url": "https://www.topflightraces.com/",
+      "why": "Top Flight 10K on Eel Brook Common in Fulham, a short trip from London.",
+      "firstSeen": "2026-12-04",
+      "updated": "2026-12-04"
     },
     {
       "id": "brighton-10k-2027",

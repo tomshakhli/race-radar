@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-07T05:24:04Z",
+  "lastChecked": "2026-12-08T05:22:20Z",
   "races": [
     {
       "id": "telford-10k-2026",
@@ -289,12 +289,12 @@
       "distances": [
         "half"
       ],
-      "status": "announced",
-      "statusText": "Dated · entries opening soon",
+      "status": "open",
+      "statusText": "Entries open via njuko · 8:30am start",
       "url": "https://ranelagh-harriers.co.uk/ranelagh-half",
       "why": "Chip-timed riverside half through Ham and Richmond to Kingston Bridge and back, a short trip from south London.",
       "firstSeen": "2026-10-13",
-      "updated": "2026-10-13"
+      "updated": "2026-12-08"
     },
     {
       "id": "chester-half-2027",

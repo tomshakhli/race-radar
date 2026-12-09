@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-08T05:22:20Z",
+  "lastChecked": "2026-12-09T05:26:56Z",
   "races": [
     {
       "id": "telford-10k-2026",
@@ -119,12 +119,12 @@
       "distances": [
         "10k"
       ],
-      "status": "announced",
-      "statusText": "Dated · entry status not confirmed",
+      "status": "open",
+      "statusText": "Entries open via RunThrough · £34 · Top Flight elite entry via OpenTrack",
       "url": "https://www.topflightraces.com/",
       "why": "Top Flight 10K at Battersea Park's Millennium Arena, a short trip from south London.",
       "firstSeen": "2026-12-04",
-      "updated": "2026-12-04"
+      "updated": "2026-12-09"
     },
     {
       "id": "bmc-lee-valley-indoor-2027",
@@ -166,12 +166,12 @@
         "mile",
         "3k"
       ],
-      "status": "announced",
-      "statusText": "Advance notice · entries not open",
+      "status": "open",
+      "statusText": "Entries open via OpenTrack · closes 5 Feb 2027",
       "url": "https://bmaf.org.uk/fixtures/",
       "why": "British Masters indoor championships (20–21 Feb), normally including 1500m and 3000m – masters age groups only.",
       "firstSeen": "2026-10-13",
-      "updated": "2026-10-13"
+      "updated": "2026-12-09"
     },
     {
       "id": "fnul-feb-2027",

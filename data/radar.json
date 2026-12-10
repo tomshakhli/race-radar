@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-09T05:26:56Z",
+  "lastChecked": "2026-12-10T05:26:50Z",
   "races": [
     {
       "id": "telford-10k-2026",
@@ -319,12 +319,12 @@
       "distances": [
         "10k"
       ],
-      "status": "announced",
-      "statusText": "Dated · entries opening soon",
+      "status": "open",
+      "statusText": "Entries open via njuko · 9am start",
       "url": "https://ranelagh-harriers.co.uk/ranelagh-10k",
       "why": "Flat two-lap, chip-timed 10K along the Thames towpath through Ham, run by Richmond club Ranelagh Harriers.",
       "firstSeen": "2026-10-30",
-      "updated": "2026-10-30"
+      "updated": "2026-12-10"
     },
     {
       "id": "altrincham-10k-2027",

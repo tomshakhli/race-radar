@@ -1,23 +1,6 @@
 {
-  "lastChecked": "2026-12-11T05:25:18Z",
+  "lastChecked": "2026-12-14T05:27:29Z",
   "races": [
-    {
-      "id": "telford-10k-2026",
-      "name": "Telford 10K",
-      "date": "2026-12-13",
-      "venue": "Telford International Centre",
-      "distances": [
-        "10k"
-      ],
-      "status": "act",
-      "statusText": "Sun 13 Dec · page says elite email entries ran to early Dec · wave status unconfirmed · no waiting list",
-      "url": "https://www.atwevents.co.uk/e/telford-10k-2026-9928",
-      "why": "Billed as the fastest 10K course in the UK – flat and traffic-free. Mass waves have gone; the fast wave is still open.",
-      "firstSeen": "2026-10-05",
-      "updated": "2026-12-11",
-      "contactEmail": "telford10k@yahoo.co.uk",
-      "contactLabel": "Elite entries (sub-30:30 men / sub-35:00 women)"
-    },
     {
       "id": "serpentine-lfotm-5k-dec-2026",
       "name": "Serpentine Last Friday of the Month 5K – December",
@@ -26,12 +9,12 @@
       "distances": [
         "5k"
       ],
-      "status": "act",
-      "statusText": "Online entry only · usually sells out a week before",
+      "status": "closed",
+      "statusText": "Eventrac shows Closed · entries via Serpentine website · check there",
       "url": "https://serpentinertc.eventrac.co.uk/e/last-friday-of-the-month-5k-14056",
       "why": "Lunchtime two-lap 5K on a flat Hyde Park course run by Serpentine RTC – an easy central London PB chance.",
       "firstSeen": "2026-11-30",
-      "updated": "2026-12-07"
+      "updated": "2026-12-14"
     },
     {
       "id": "ribble-valley-10k-2026",
@@ -325,6 +308,21 @@
       "why": "Flat two-lap, chip-timed 10K along the Thames towpath through Ham, run by Richmond club Ranelagh Harriers.",
       "firstSeen": "2026-10-30",
       "updated": "2026-12-10"
+    },
+    {
+      "id": "bmaf-5000m-derby-2027",
+      "name": "BMAF Pentathlon and 5000m Championships",
+      "date": "2027-06-19",
+      "venue": "Moorways, Derby",
+      "distances": [
+        "5k"
+      ],
+      "status": "announced",
+      "statusText": "Dated · Advance Notice · entries not open",
+      "url": "https://bmaf.org.uk/fixtures/",
+      "why": "UK masters 5000m track championship, masters age groups only (35 and over).",
+      "firstSeen": "2026-12-14",
+      "updated": "2026-12-14"
     },
     {
       "id": "altrincham-10k-2027",

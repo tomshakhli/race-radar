@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-23T05:20:43Z",
+  "lastChecked": "2026-12-24T05:20:07Z",
   "races": [
     {
       "id": "ribble-valley-10k-2026",
@@ -10,11 +10,11 @@
         "10k"
       ],
       "status": "act",
-      "statusText": "Entries open · OpenTrack closes 25 Dec · race in 4 days",
+      "statusText": "Entries open · OpenTrack closes 25 Dec · race in 3 days",
       "url": "https://data.opentrack.run/it/o/GBR/TOPFL/",
       "why": "Top Flight series finale with a competitive front field over the festive period.",
       "firstSeen": "2026-10-13",
-      "updated": "2026-12-23"
+      "updated": "2026-12-24"
     },
     {
       "id": "fnul-nye-2026",
